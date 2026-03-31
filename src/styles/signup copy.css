@@ -1,0 +1,145 @@
+/* MAIN */
+.signup-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+/* LEFT PANEL */
+.signup-left {
+  width: 50%;
+  background: #0d9488;
+  color: white;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.logo-box {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+/* TEXT */
+.signup-left h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.signup-left p {
+  color: #d1f5f5;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* FEATURES */
+.features {
+  list-style: none;
+  padding: 0;
+}
+
+.features li {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* RIGHT PANEL */
+.signup-right {
+  width: 50%;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* WRAPPER (FIX ALIGNMENT) */
+.signup-right > div {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* HEADER */
+.signup-right h2 {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* FORM BOX */
+.signup-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* LABEL */
+.signup-box label {
+  font-size: 14px;
+  font-weight: 500;
+  display: block;
+  margin-top: 10px;
+}
+
+/* INPUT */
+.input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* BUTTON (FIXED — no class needed) */
+.signup-box button {
+  width: 100%;
+  background: #0d9488;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.signup-box button:hover {
+  background: #0f766e;
+}
+
+/* LOGIN LINK */
+.login-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-text a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 10px;
+  color: #6b7280;
+}

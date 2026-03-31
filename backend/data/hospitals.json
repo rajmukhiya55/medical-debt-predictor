@@ -1,0 +1,3502 @@
+[
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 821
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 299167
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 264914
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 160083
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 126313
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1441
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 271316
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 767573
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 222885
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 144800
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1356
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 257873
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 513136
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 247686
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 141454
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1299
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 250603
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 446044
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 219842
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 76991
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1551
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 346598
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 715056
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 161549
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 121384
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 551
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 474953
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 446153
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 252355
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 126929
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 250
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 137229
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 80043
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 30369
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 28585
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1574
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 432955
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 340178
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 147031
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 114406
+  },
+  {
+    "name": "AIIMS",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 347
+  },
+  {
+    "name": "AIIMS",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 131265
+  },
+  {
+    "name": "AIIMS",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 165202
+  },
+  {
+    "name": "AIIMS",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 63522
+  },
+  {
+    "name": "AIIMS",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 32488
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 760
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 473141
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 479052
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 190884
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 116018
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1649
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 371880
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 259803
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 179393
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 112691
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 792
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 343192
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 396968
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 149112
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 36795
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1774
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 494699
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 716832
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 279530
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 93210
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1362
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 152443
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 794535
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 142358
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 110618
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 809
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 175415
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 517554
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 105035
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 80114
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1727
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 236560
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 541978
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 284840
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 38287
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1068
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 483823
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 962884
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 113251
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 59763
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1350
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 269467
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 906905
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 98019
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 116880
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1101
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 358380
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 389876
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 299189
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 55680
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 726
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 341143
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 955950
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 84628
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 139083
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1813
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 442958
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 571614
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 202610
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 34936
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1509
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 498672
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 412014
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 248782
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 56317
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1646
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 162933
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 444473
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 115849
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 116895
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1620
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 185799
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 685895
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 245536
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 87754
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1579
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 425776
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 768330
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 251276
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 98389
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 361
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 139044
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 176607
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 42130
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 39997
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 628
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 494311
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 593573
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 269829
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 68191
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1742
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 470546
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 855917
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 185620
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 130065
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1443
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 327423
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 700855
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 91870
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 42954
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 793
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 413482
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 997673
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 204812
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 42670
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 801
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 363583
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 685612
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 162294
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 72542
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 797
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 460306
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 523299
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 139045
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 119121
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1514
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 170156
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 354728
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 224197
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 113687
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1313
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 372075
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 408340
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 108620
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 50589
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1864
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 248747
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 934189
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 231168
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 30494
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 830
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 260060
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 241591
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 294231
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 131780
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 530
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 159186
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 821485
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 284366
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 90182
+  },
+  {
+    "name": "AIIMS",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 426
+  },
+  {
+    "name": "AIIMS",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 98168
+  },
+  {
+    "name": "AIIMS",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 266850
+  },
+  {
+    "name": "AIIMS",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 85982
+  },
+  {
+    "name": "AIIMS",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 33302
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1908
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 314454
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 485660
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 126066
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 106465
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1929
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 246300
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 324761
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 222223
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 37485
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1603
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 198913
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 221504
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 183653
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 67039
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 734
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 333943
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 363390
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 157619
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 41270
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 773
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 409975
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 635695
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 140640
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 147157
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 863
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 165233
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 514702
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 190498
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 57499
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 833
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 276650
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 502612
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 209257
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 72321
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1098
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 481207
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 352863
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 123278
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 114066
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1116
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 368170
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 294907
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 282254
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 104244
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1878
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 395289
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 953405
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 268901
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 41020
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 495
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 100275
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 299710
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 34079
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 10086
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 768
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 498675
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 958307
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 260656
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 74126
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1890
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 170539
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 248389
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 187026
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 32122
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1175
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 313673
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 206666
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 269931
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 124485
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1659
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 283447
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 319704
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 131036
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 100105
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1254
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 390341
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 688829
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 92548
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 41693
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1810
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 321686
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 344842
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 132151
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 66881
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1802
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 352210
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 365392
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 123446
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 85695
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Pune",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 215
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Pune",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 127270
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Pune",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 92250
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Pune",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 87435
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Pune",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 34456
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1164
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 413474
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 942464
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 268340
+  },
+  {
+    "name": "Narayana Health",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 147753
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 540
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 472781
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 287244
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 261082
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 34134
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 709
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 215688
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 346878
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 229251
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 55255
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1215
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 258889
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 288616
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 180319
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 88887
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 266
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 94067
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 168538
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 38073
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Chennai",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 21013
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1285
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 235071
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 565174
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 189430
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 143311
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 719
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 481945
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 421963
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 169970
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 59253
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 815
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 404189
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 859634
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 194227
+  },
+  {
+    "name": "Care Hospital",
+    "location": "Ahmedabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 125162
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 937
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 392890
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 778734
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 212744
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 131438
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1713
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 267542
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 360196
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 195617
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 31200
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 186
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 122767
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 264620
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 27660
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Kolkata",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 34407
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 627
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 258872
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 823185
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 212333
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 142748
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 912
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 302920
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 258992
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 159493
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 64399
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1779
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 441551
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 329055
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 242516
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 105450
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1588
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 289883
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 881875
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 294353
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 94155
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 973
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 315342
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 890316
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 164205
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 43539
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1237
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 412400
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 798947
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 216532
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 95548
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1024
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 425806
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 205940
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 163114
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 140592
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1908
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 468424
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 439046
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 262993
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 86323
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 811
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 237374
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 778641
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 165434
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 97207
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 994
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 321039
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 419470
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 148503
+  },
+  {
+    "name": "Medanta Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 57011
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 875
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 172402
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 965006
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 268222
+  },
+  {
+    "name": "BLK Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 145690
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1310
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 443692
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 990015
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 90248
+  },
+  {
+    "name": "Lilavati Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 87028
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1361
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 267401
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 921873
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 232945
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 89628
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 718
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 401697
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 809462
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 164400
+  },
+  {
+    "name": "Yashoda Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 141579
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1787
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 262390
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 555260
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 211969
+  },
+  {
+    "name": "Hinduja Hospital",
+    "location": "Delhi",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 42707
+  },
+  {
+    "name": "AIIMS",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 474
+  },
+  {
+    "name": "AIIMS",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 92907
+  },
+  {
+    "name": "AIIMS",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 284911
+  },
+  {
+    "name": "AIIMS",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 72617
+  },
+  {
+    "name": "AIIMS",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 12654
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1874
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 306935
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 439809
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 113444
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 70365
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 743
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 383749
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 692785
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 284770
+  },
+  {
+    "name": "Columbia Asia Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 67770
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1338
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 295149
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 382903
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 233104
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Hyderabad",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 37804
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1819
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 229125
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 365323
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 85746
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 95288
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1191
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 331903
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 485569
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 213633
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 140806
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 299
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 55776
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 251334
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 33118
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Mumbai",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 38073
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 377
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 131044
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 227863
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 38241
+  },
+  {
+    "name": "AIIMS",
+    "location": "Hyderabad",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 13762
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1856
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 193115
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 516881
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 268528
+  },
+  {
+    "name": "Kokilaben Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 145750
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 998
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 192395
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 282617
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 192703
+  },
+  {
+    "name": "Fortis Hospital",
+    "location": "Bangalore",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 134965
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1505
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 226300
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 229422
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 163473
+  },
+  {
+    "name": "Manipal Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 49992
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1900
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 340210
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 602806
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 185781
+  },
+  {
+    "name": "Apollo Hospital",
+    "location": "Pune",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 30910
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1571
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 497313
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 839145
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 180144
+  },
+  {
+    "name": "Global Hospital",
+    "location": "Mumbai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 51463
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 1723
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 449125
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 933520
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 245343
+  },
+  {
+    "name": "Amrita Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 119320
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 632
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 155793
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 771557
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 198060
+  },
+  {
+    "name": "Aster Hospital",
+    "location": "Chennai",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 101420
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "General Checkup",
+    "cost": 204
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Cardiac Surgery",
+    "cost": 63582
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Cancer Treatment",
+    "cost": 144315
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Orthopedic Surgery",
+    "cost": 84301
+  },
+  {
+    "name": "Tata Memorial Hospital",
+    "location": "Ahmedabad",
+    "type": "Government",
+    "treatment": "Maternity Care",
+    "cost": 16964
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "General Checkup",
+    "cost": 661
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cardiac Surgery",
+    "cost": 395017
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Cancer Treatment",
+    "cost": 497895
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Orthopedic Surgery",
+    "cost": 154964
+  },
+  {
+    "name": "Max Super Speciality Hospital",
+    "location": "Kolkata",
+    "type": "Private",
+    "treatment": "Maternity Care",
+    "cost": 74878
+  }
+]
